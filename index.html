@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>THE FIGHTER EDITION® — Wear Your Fighter.</title>
+  <meta name="description" content="THE FIGHTER EDITION® — Ropa para luchadores. For those who fight, in the ring and in life. Próximamente / Coming soon.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://thefighteredition.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="THE FIGHTER EDITION®">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://thefighteredition.com/">
+  <meta property="og:title" content="THE FIGHTER EDITION® — Wear Your Fighter.">
+  <meta property="og:description" content="Ropa para luchadores. For those who fight, in the ring and in life. Próximamente / Coming soon.">
+  <meta property="og:image" content="https://thefighteredition.com/assets/og-image.png">
+  <meta property="og:image:secure_url" content="https://thefighteredition.com/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="THE FIGHTER EDITION® — WEAR YOUR FIGHTER.">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE FIGHTER EDITION® — Wear Your Fighter.">
+  <meta name="twitter:description" content="Ropa para luchadores. For those who fight, in the ring and in life. Próximamente / Coming soon.">
+  <meta name="twitter:image" content="https://thefighteredition.com/assets/og-image.png">
+
+  <!-- Icons -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" href="/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero__logo">
+        <img src="/assets/logo.svg" width="1024" height="122" alt="THE FIGHTER EDITION® — WEAR YOUR FIGHTER." decoding="async" fetchpriority="high">
+      </h1>
+
+      <p class="hero__soon reveal" style="--d:.9s">
+        <span class="nowrap">Próximamente</span><span class="dot" aria-hidden="true">·</span><span class="nowrap" lang="en">Coming soon</span>
+      </p>
+
+      <a class="hero__scroll reveal" style="--d:1.4s" href="#marca" aria-label="Descubre más / Discover more">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- BRAND -->
+    <section class="brand" id="marca" aria-label="La marca / The brand">
+      <div class="brand__inner">
+        <p class="brand__es reveal">Ropa para luchadores.</p>
+        <p class="brand__en reveal" lang="en" style="--d:.15s">For those who fight, in the ring and in life.</p>
+      </div>
+    </section>
+
+    <!-- DROP 01 -->
+    <section class="drop" aria-labelledby="drop-title">
+      <div class="drop__frame reveal">
+        <p class="eyebrow">THE FIGHTER EDITION®</p>
+        <h2 class="drop__title" id="drop-title">Drop 01</h2>
+        <p class="drop__sub"><span class="nowrap">Próximamente</span><span class="dot" aria-hidden="true">·</span><span class="nowrap" lang="en">Coming soon</span></p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 class="eyebrow reveal" id="contact-title">Contacto <span class="dot" aria-hidden="true">·</span> <span lang="en">Contact</span></h2>
+      <a class="contact__mail reveal" style="--d:.1s" href="mailto:contact@thefighteredition.com">contact@thefighteredition.com</a>
+      <a class="contact__ig reveal" style="--d:.2s" href="https://www.instagram.com/thefighteredition/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/>
+        </svg>
+        <span>@thefighteredition</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 The Fighter Edition</p>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll('.brand .reveal, .drop .reveal, .contact .reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.2, rootMargin: '0px 0px -8% 0px' });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
